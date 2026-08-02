@@ -1,0 +1,6 @@
+# Temporary test artifacts
+*.png
+!badhan_logo_clean.png
+*.pdf
+logo_base64.txt
+.DS_Store
